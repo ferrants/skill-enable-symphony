@@ -1,0 +1,11 @@
+{
+  "name": "enable-symphony",
+  "version": "1.0.0",
+  "description": "Audit and implement Symphony-pattern automation for coding agent orchestration — continuous, issue-driven coding with Codex, Claude Code, or any AI coding agent.",
+  "author": {
+    "name": "Matt Ferrante"
+  },
+  "repository": "https://github.com/ferrants/skill-enable-symphony",
+  "license": "MIT",
+  "keywords": ["symphony", "orchestration", "codex", "claude-code", "automation", "issue-tracker", "linear", "github-issues", "coding-agent"]
+}
